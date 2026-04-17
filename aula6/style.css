@@ -1,0 +1,13 @@
+.titulo {
+    text-align: center;
+};
+
+.selecao {
+    margin: auto auto;
+}
+
+.col {
+    display: grid;  
+    align-items: center;
+    justify-content: center;    
+}
