@@ -11,7 +11,7 @@
 // Cupom de Desconto = Não Implementado
 
 const Mercado = require("./Mercado.js");
-const mercado = new Mercado("Mercado Teste");
+const mercado = new Mercado("Mercado Aceleração");
 
 mercado.cadastarProduto("Arroz 5kg", 25.00);
 mercado.cadastarProduto("Feijão 1kg", 20.00);
